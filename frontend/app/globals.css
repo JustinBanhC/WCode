@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --card: #18181b;
+  --card-border: #27272a;
+  --accent: #6d28d9;
+  --accent-light: #8b5cf6;
+  --muted: #a1a1aa;
+  --success: #22c55e;
+  --error: #ef4444;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-muted: var(--muted);
+  --color-success: var(--success);
+  --color-error: var(--error);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Diff syntax highlighting */
+.diff-add {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.08);
+}
+.diff-remove {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.08);
+}
+.diff-header {
+  color: #8b5cf6;
+}

@@ -1,0 +1,21 @@
+# ChromaDB local storage
+chroma_db/
+
+# Environment variables
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+.vercel/
